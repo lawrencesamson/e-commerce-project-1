@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* ================================
+   FRONT-END STYLE GUIDE
+   ================================ */
+
+/* 1. Fonts
+   ------------------------------- */
+
+:root {
+  /* 2. Layout Breakpoints
+     ------------------------------- */
+  --mobile-width: 375px;
+  --desktop-width: 1440px;
+
+  /* 3. Colors
+     ------------------------------- */
+  /* Primary */
+  --color-orange: hsl(26, 100%, 55%);
+  --color-pale-orange: hsl(25, 100%, 94%);
+
+  /* Neutral */
+  --color-very-dark-blue: hsl(220, 13%, 13%);
+  --color-dark-grayish-blue: hsl(219, 9%, 45%);
+  --color-grayish-blue: hsl(220, 14%, 75%);
+  --color-light-grayish-blue: hsl(223, 64%, 98%);
+  --color-white: hsl(0, 0%, 100%);
+  --color-black: hsl(0, 0%, 0%);
+  --color-black-75: hsla(0, 0%, 0%, 0.75);
+
+  /* 4. Typography
+     ------------------------------- */
+  --font-family-base: 'Kumbh Sans', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+  --font-size-body: 16px;
+}
+
+/* ================================
+   BASE STYLES
+   ================================ */
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-very-dark-blue);
+  background-color: var(--color-white);
+  line-height: 1.6;
+}
+
+/* ================================
+   UTILITIES / HELPERS
+   ================================ */
+
+.text-orange {
+  color: var(--color-orange);
+}
+
+.text-dark {
+  color: var(--color-very-dark-blue);
+}
+
+.text-gray {
+  color: var(--color-dark-grayish-blue);
+}
+
+.bg-orange {
+  background-color: var(--color-orange);
+}
+
+.bg-light {
+  background-color: var(--color-light-grayish-blue);
+}
+
+/* Responsive helpers */
+@media (max-width: 375px) {
+  body {
+    font-size: 14px;
+    /* example tweak for mobile */
+  }
+}
